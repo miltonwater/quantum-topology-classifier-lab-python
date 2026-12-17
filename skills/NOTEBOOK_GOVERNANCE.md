@@ -17,5 +17,7 @@ This policy covers Jupyter and Quarto notebooks and their accompanying figures, 
 
 ## AI disclosure
 
-- Record assistance in the [AI assistance log](../docs/AI_ASSISTANCE_LOG.md): date, tool, task, what changed or was checked, and what was not verified. Distinguish review and debugging from generated or adapted material.
+Keep each document's assistance log beside it. Use the exact document filename stem plus `-HELP_LOG.md`: for `example.ipynb`, use `example-HELP_LOG.md`. If the document is renamed, rename its log and update inbound links in the same commit.
+
+- Record assistance in the [AI assistance log](../src/main/juypter/QSBench-QuantumTopologyClassifer-juypter-HELP_LOG.md): date, tool, task, what changed or was checked, and what was not verified. Distinguish review and debugging from generated or adapted material.
 - Follow the applicable course policy and include a short **AI Use Statement** in the submitted notebook. State what assistance actually informed the work and identify any incorporated AI-generated material, as permitted. The log is not a substitute for that statement.

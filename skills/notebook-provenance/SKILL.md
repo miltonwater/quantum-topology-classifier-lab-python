@@ -5,7 +5,7 @@ description: Audit Jupyter and Quarto notebooks for naming, citations, authorshi
 
 # Review notebook provenance
 
-Follow the [notebook governance policy](../NOTEBOOK_GOVERNANCE.md). Preserve original notes and label additions separately. Use the [AI assistance log](../../docs/AI_ASSISTANCE_LOG.md) for the scope of AI review and checks; don't treat it as the submitted notebook's AI Use Statement.
+Follow the [notebook governance policy](../NOTEBOOK_GOVERNANCE.md). Preserve original notes and label additions separately. Use the [AI assistance log](../../src/main/juypter/QSBench-QuantumTopologyClassifer-juypter-HELP_LOG.md) for the scope of AI review and checks; don't treat it as the submitted notebook's AI Use Statement.
 
 1. Read source repositories without modifying them. Keep the audit inventory private. Record each original path and revision, suggested filename, conspicuous evidence, and a proposed destination under [notebooks/](../../notebooks/).
 2. Review cells, markdown, figures, outputs, attachments and notebook metadata. Label material **author notes**, **AI-assisted**, **instructor/course**, **third-party**, or **unknown**. If provenance is mixed, tag the relevant section or cell. Never guess from writing style.

@@ -9,7 +9,7 @@
 
 ### Google Colab
 
-[Open the GitHub notebook in Colab](https://colab.research.google.com/github/miltonwater/quantum-topology-classifier-lab-python/blob/main/src/main/juypter/CSC310_QSBench_Final.ipynb). That opens the published copy. To test unpublished local edits, upload the local `.ipynb` through Colab instead. Neither approach needs `git clone`. Run from a fresh runtime before sharing the notebook for grading.
+[Open the GitHub notebook in Colab](https://colab.research.google.com/github/miltonwater/quantum-topology-classifier-lab-python/blob/main/src/main/juypter/QSBench-QuantumTopologyClassifer-juypter.ipynb). That opens the published copy. To test unpublished local edits, upload the local `.ipynb` through Colab instead. Neither approach needs `git clone`. Run from a fresh runtime before sharing the notebook for grading.
 
 ### Local VS Code with Git Bash
 
@@ -20,7 +20,7 @@ git clone https://github.com/miltonwater/quantum-topology-classifier-lab-python.
 cd quantum-topology-classifier-lab-python
 ```
 
-Open the repo folder in VS Code, then open [CSC310_QSBench_Final.ipynb](CSC310_QSBench_Final.ipynb) and select the Python kernel you intend to use. For the notebook's current Hub loader, run `%pip install datasets` in that kernel if it isn't installed. For the direct Parquet approach below, use `%pip install pandas pyarrow` if needed.
+Open the repo folder in VS Code, then open [QSBench-QuantumTopologyClassifer-juypter.ipynb](QSBench-QuantumTopologyClassifer-juypter.ipynb) and select the Python kernel you intend to use. For the notebook's current Hub loader, run `%pip install datasets` in that kernel if it isn't installed. For the direct Parquet approach below, use `%pip install pandas pyarrow` if needed.
 
 If you already use Anaconda, you can select a Python 3.12 conda environment with `ipykernel` as the VS Code kernel. It is an alternative to a Python virtual environment, not an extra requirement. Colab uses its own runtime either way.
 
