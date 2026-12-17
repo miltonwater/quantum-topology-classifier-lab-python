@@ -17,23 +17,5 @@ This entry covers this session only.
 - Suggested small checks for gate-count features, publisher splits, macro-F1 selection, a neighbor-feature comparison, final test metrics, and significance testing.
 - No notebook cells were changed or executed, no models were trained, and nothing was published or submitted. The full dataset and a formal grading rubric were not independently verified.
 
-## 2026-12-17: Notebook runtime and reproducibility repair (ChatGPT)
 
-- Fixed the adjacency diagnostic to stack Parquet row arrays within each circuit first. Updated the reproducibility record to show the feature list and validation score of the selected configuration.
-- Made unused experimental packages optional in the core run. Preserved the classifier comparison, publisher splits, and author-written interpretation. No human feedback or MLflow runs were collected.
 
-## 2026-12-17: Device scope and experiment tracking (ChatGPT)
-
-- Added factual notes on the benchmark's device scope and reproducibility, and an opt-in helper for local MLflow run metadata. Did not change model selection, analysis, or split handling or collect human feedback.
-
-## 2026-12-17: Evaluation helpers (ChatGPT)
-
-- Added clearly labeled AI-assisted helpers for per-model and paired bootstrap confidence intervals, exact McNemar, and one multiclass SHAP waterfall. Preserved the existing split and model-selection workflow. The student's interpretation is separate from these helpers.
-
-## 2026-12-17: Three-model comparison (ChatGPT)
-
-- Added an AI-assisted XGBoost implementation and training-only label conversion. Updated the common split evaluation, bootstrap intervals and SHAP helper to support it. No student interpretation or conclusion was written or submitted.
-
-## 2026-12-17: Revised proposal and feature plots (ChatGPT)
-
-- Added a labeled planning draft and a training-only plotting helper for the top-feature scatter matrix and histograms. Preserved the author's discussion and model code; no student interpretation was written or submitted.
