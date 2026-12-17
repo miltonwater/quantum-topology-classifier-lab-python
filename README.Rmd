@@ -16,6 +16,71 @@ QuSpin, Kwant
 
 ## Setup
 
+```{bash}
+# py -m pip install --upgrade pip
+
+# mkdir -p /git-checkouts
+
+# cd /git-checkouts
+
+# git clone https://github.com/miltonwater/quantum-topology-classifier-lab-python.git
+
+# cd quantum-topology-classifier-lab-python
+
+# curl -LsSf https://hf.co/cli/install.sh | bash
+
+# cd /data/bronze
+
+# hf download hf://datasets/QSBench/QSBench-Core-v1.0.0-demo@refs/convert/parquet/default/train/0000.parquet
+# hf download hf://datasets/QSBench/QSBench-Core-v1.0.0-demo@refs/convert/parquet/default/train/0001.parquet
+# hf download hf://datasets/QSBench/QSBench-Core-v1.0.0-demo@refs/convert/parquet/default/train/0002.parquet
+# hf download hf://datasets/QSBench/QSBench-Core-v1.0.0-demo@refs/convert/parquet/default/train/0003.parquet
+# hf download hf://datasets/QSBench/QSBench-Core-v1.0.0-demo@refs/convert/parquet/default/train/0004.parquet
+# hf download hf://datasets/QSBench/QSBench-Core-v1.0.0-demo@refs/convert/parquet/default/train/0005.parquet
+# hf download hf://datasets/QSBench/QSBench-Core-v1.0.0-demo@refs/convert/parquet/default/train/0006.parquet
+# hf download hf://datasets/QSBench/QSBench-Core-v1.0.0-demo@refs/convert/parquet/default/train/0007.parquet
+
+# cd ./
+
+# jupyter notebook
+```
+
+## Getting Started
+
+```{bash}
+# COMMENT FOR GOOGLE-COLAB
+# juypter notebooks
+# %pip install -q notebook 
+# https://github.com/microsoft/vscode-jupyter/wiki/Setting-Up-Run-by-Line-and-Debugging-for-Notebooks
+# %pip install -q -U ipykernel
+```
+
+## Loading parquet files
+
+(Read Parquet)<https://pandas.pydata.org/docs/reference/api/pandas.read_parquet.html>
+
+When I noticed there was a better way to download this data files. I found an interesting skills.
+
+```{bash}
+# Hint: The `hf-cli` skill is not installed. Run `hf skills add -g` to teach your AI agents how to use the `hf` CLI.
+
+hf skills add -g
+```
+
+*command line hugging face* :D
+
+### hf-cli
+
+There was a warning too.
+
+```{bash}
+# Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+```
+
+The parquet were downloaded to a cache folder. There is a couple more steps to create a symlink from cache to repo bronze folder.
+
+My .gitignore is not including the parquet I just copied into repo bronze folder.
+
 This are commands to run in bash. Could exchange for powershell. The idea is was to have this data set local.
 
 Git has the parquet files in it. The data is 34+MB and including in the ../data/bronze/ folder for now.
