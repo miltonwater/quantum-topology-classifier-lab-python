@@ -20,7 +20,7 @@ git clone https://github.com/miltonwater/quantum-topology-classifier-lab-python.
 cd quantum-topology-classifier-lab-python
 ```
 
-Open the repo folder in VS Code, then open [QSBench-QuantumTopologyClassifer-juypter.ipynb](QSBench-QuantumTopologyClassifer-juypter.ipynb) and select the Python kernel you intend to use. For the notebook's current Hub loader, run `%pip install datasets` in that kernel if it isn't installed. For the direct Parquet approach below, use `%pip install pandas pyarrow` if needed.
+Open the repo folder in VS Code, then open [QSBench-QuantumTopologyClassifer-juypter.ipynb](QSBench-QuantumTopologyClassifer-juypter.ipynb) and select the Python kernel you intend to use. For the notebook's current Hub loader, run `%pip install datasets` in that kernel if it isn't installed. For the direct Parquet approach below, use `%pip install pandas pyarrow` if needed. The three-model comparison also needs [XGBoost](https://xgboost.readthedocs.io/en/stable/python/python_api.html#xgboost.XGBClassifier); run `%pip install -q xgboost` in the notebook kernel if it is missing.
 
 If you already use Anaconda, you can select a Python 3.12 conda environment with `ipykernel` as the VS Code kernel. It is an alternative to a Python virtual environment, not an extra requirement. Colab uses its own runtime either way.
 

@@ -91,3 +91,8 @@ These files were already tracked. The repository owner confirmed reuse for this 
 
 - [SciPy binomtest](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.binomtest.html) and [Statsmodels McNemar documentation](https://www.statsmodels.org/stable/generated/statsmodels.stats.contingency_tables.mcnemar.html): exact paired correctness check. Statsmodels is a reference, not a notebook dependency.
 - [SHAP TreeExplainer](https://shap.readthedocs.io/en/stable/generated/shap.TreeExplainer.html) and [waterfall API](https://shap.readthedocs.io/en/stable/generated/shap.plots.waterfall.html): explanation of one predicted class.
+
+## XGBoost comparison references
+
+- [XGBoost Python API: XGBClassifier](https://xgboost.readthedocs.io/en/stable/python/python_api.html#xgboost.XGBClassifier) for the multiclass estimator and raw class scores.
+- [scikit-learn LabelEncoder](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.LabelEncoder.html) for training-only target encoding and prediction decoding.
