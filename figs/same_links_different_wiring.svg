@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260" role="img" aria-labelledby="title desc">
+  <title id="title">Same number of links, different wiring</title>
+  <desc id="desc">Both graphs have four nodes and three links. The chain has maximum degree 2 and two odd-degree nodes. The star has maximum degree 3 and four odd-degree nodes.</desc>
+  <rect x="1" y="1" width="718" height="258" rx="16" fill="#f4f7fb" stroke="#b9c7da"/>
+  <g fill="#102947" text-anchor="middle" font-family="system-ui, sans-serif">
+    <text x="360" y="40" font-size="25" font-weight="700">Same number of links, different wiring</text>
+    <text x="190" y="82" font-size="21" font-weight="700">Chain</text>
+    <text x="530" y="82" font-size="21" font-weight="700">Star</text>
+    <text x="190" y="230" font-size="17">Max degree: 2 · Odd-degree nodes: 2</text>
+    <text x="530" y="230" font-size="17">Max degree: 3 · Odd-degree nodes: 4</text>
+  </g>
+  <g fill="none" stroke="#305879" stroke-width="4">
+    <path d="M83 153H297 M530 151V110 M530 151L460 193 M530 151L600 193"/>
+  </g>
+  <g fill="#fff" stroke="#305879" stroke-width="3">
+    <circle cx="83" cy="153" r="12"/><circle cx="154" cy="153" r="12"/>
+    <circle cx="226" cy="153" r="12"/><circle cx="297" cy="153" r="12"/>
+    <circle cx="530" cy="110" r="12"/><circle cx="530" cy="151" r="12"/>
+    <circle cx="460" cy="193" r="12"/><circle cx="600" cy="193" r="12"/>
+  </g>
+</svg>

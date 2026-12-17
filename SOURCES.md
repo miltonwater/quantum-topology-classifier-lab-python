@@ -63,3 +63,9 @@ The [project conventions](skills/NAMING_CONVENTIONS.md) reference [Google Search
 - [OMDb API](https://www.omdbapi.com/): source for request parameters and the response fields used in [MovieList](depend-requests/README.md).
 - [Requests quickstart](https://requests.readthedocs.io/en/latest/user/quickstart/): optional dependency reference, not a runtime requirement for the core examples.
 - [GitHub sensitive data guidance](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository): basis for the repository rule to revoke or rotate exposed keys first.
+
+## Final notebook figures
+
+- [Fourier screenshot](figs/fourier-Screenshot%202026-12-17%20013401.jpg): Randall Munroe, [“Fourier,” xkcd #26](https://xkcd.com/26/), [CC BY-NC 2.5](https://creativecommons.org/licenses/by-nc/2.5/). Screenshot of the publisher's page. Its license is separate from the repository's code license.
+- [Same number of links, different wiring](figs/same_links_different_wiring.svg): original AI-assisted illustration of two synthetic graphs. Uses no QSBench records or presenter artwork.
+- Linked, not reproduced: Jasmin Bedow and Dirk K. Morr (2025), [“Solving the Bernstein-Vazirani problem using Majorana-based topological quantum algorithms,” Figure 2](https://www.nature.com/articles/s41534-025-01120-y/figures/2).
