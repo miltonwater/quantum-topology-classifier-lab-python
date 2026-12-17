@@ -15,6 +15,8 @@ format:
     # css: styles.css
     toc: true
     html-math-method: katex
+    # The HTML site does not publish PDFs; they can still be rendered separately.
+    format-links: false
   pdf:
     documentclass: report
     margin-left: 30mm

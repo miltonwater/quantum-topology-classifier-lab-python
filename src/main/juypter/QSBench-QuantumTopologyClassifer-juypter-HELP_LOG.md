@@ -33,3 +33,7 @@ This entry covers this session only.
 ## 2026-12-17: Three-model comparison (ChatGPT)
 
 - Added an AI-assisted XGBoost implementation and training-only label conversion. Updated the common split evaluation, bootstrap intervals and SHAP helper to support it. No student interpretation or conclusion was written or submitted.
+
+## 2026-12-17: Revised proposal and feature plots (ChatGPT)
+
+- Added a labeled planning draft and a training-only plotting helper for the top-feature scatter matrix and histograms. Preserved the author's discussion and model code; no student interpretation was written or submitted.
