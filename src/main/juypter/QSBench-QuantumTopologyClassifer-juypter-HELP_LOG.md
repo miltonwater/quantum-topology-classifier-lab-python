@@ -21,3 +21,7 @@ This entry covers this session only.
 
 - Fixed the adjacency diagnostic to stack Parquet row arrays within each circuit first. Updated the reproducibility record to show the feature list and validation score of the selected configuration.
 - Made unused experimental packages optional in the core run. Preserved the classifier comparison, publisher splits, and author-written interpretation. No human feedback or MLflow runs were collected.
+
+## 2026-12-17: Device scope and experiment tracking (ChatGPT)
+
+- Added factual notes on the benchmark's device scope and reproducibility, and an opt-in helper for local MLflow run metadata. Did not change model selection, analysis, or split handling or collect human feedback.

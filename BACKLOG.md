@@ -18,8 +18,8 @@ quarto render docs
 
 - [ ] **LAB-003: Export one physics simulation and display it in SVG.** Done when a browser loads the versioned JSON and shows sites, bonds, and a labeled probability layer.
 
-- [ ] **LAB-006: Track and review the QSBench classifier.** Proposal only. Keep the core notebook runnable without new dependencies.
-  - **Track:** Add optional local MLflow logging for the dataset revision, seed, model, selected features, and validation macro-F1. Summarize use and limitations in a model card. [MLflow Tracking](https://mlflow.org/docs/latest/ml/tracking/) · [Model Cards](https://research.google/pubs/model-cards-for-model-reporting/)
+- [ ] **LAB-006: Track and review the QSBench classifier.** Optional tracking is in the notebook; the model card and human review are proposed. Keep the core notebook runnable without new dependencies.
+  - **Track:** Verify the optional local MLflow run logs the dataset revision, seed, model, selected features, and validation macro-F1. Summarize use and limitations in a model card. [MLflow Tracking](https://mlflow.org/docs/latest/ml/tracking/) · [Model Cards](https://research.google/pubs/model-cards-for-model-reporting/)
   - **Check bias:** Show per-family recall and sample counts, especially the `efficient` / `hea` confusion. Treat the synthetic benchmark as a limit on what the results say about real hardware.
   - **Review:** Pilot a local CSV with a mix of uncertain and randomly sampled validation cases. Record the reviewer’s initial judgment before showing the prediction. Log flags and reasons separately from publisher labels; leave the test split untouched. [NIST AI RMF](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/)
 
