@@ -5,6 +5,7 @@ This register lists sources for public material in the lab. This register isn't 
 | Used in | Author or organization | Title and link | Version or date | License or permission | What was used or changed |
 | --- | --- | --- | --- | --- | --- | --- |
 | [QSBench notebook](src/main/juypter/QSBench-QuantumTopologyClassifer-juypter.ipynb), SHAP section | [Professor Indrani Mandal](https://github.com/IndraniMandal) | `CSC310_wk14_shap.ipynb`, CSC 310 Week 14 | Fall 2026 | Instructor material, redistribution permission unverified | Adapted the waterfall (cell 3) and beeswarm (cell 7) to one multiclass probability. Codex assisted with plotting, verification and the adjacency fix. |
+| [QSBench notebook](src/main/juypter/QSBench-QuantumTopologyClassifer-juypter.ipynb), report headings | Professor Lutz Hamel | [Structure of a Data Analysis Report](https://nbviewer.org/github/lutzhamel/ds/blob/master/notes/24-report-writing.ipynb) | 24-report-writing.ipynb | Public link for attribution | Added report headings based on the introduction, analysis, results and discussion outline. |
 
 Add a short citation next to each adapted cell, quote, or figure and link to the corresponding source here. Distinguish original notes, AI-assisted material, instructor material, and third-party sources. Do not publish course solutions, private source links, or material you have not cleared for reuse.
 
