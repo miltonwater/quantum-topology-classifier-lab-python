@@ -1,0 +1,200 @@
+---
+title: "Topological Protection in Quantum Devices: Applications and Limits"
+author: "miltonwater"
+---
+
+# Topological Protection in Quantum Devices: Applications and Limits
+
+[Jasmine Bedow univ of British Columbia]
+
+## Qubits in current quantum computing platforms decohere Can topology us
+
+```{python}
+import numpy as np
+
+a_1 = np.array([1, 0])
+a_2 = np.array([0, 1])
+
+lattice = np.array([
+    n * a_1 + m * a_2
+    for n in range(5)
+    for m in range(5)
+])
+
+print(lattice)
+```
+
+
+## Quantum Error Correction
+
+## Build topology into devices
+
+History of Topology
+
+Leonard Euler
+
+(1707-1783)
+
+Is it possible to find a path across all bridges that uses each bridge exactly once?
+
+## Graph theory only when 0 or 2 land masses have an odd numbers of bridges
+
+Euler variant. Shape of polygons.
+
+Topological invariants
+
+C1 celonodes. Number of rods encircled by a closed path
+
+Topological invariants cannot change under continuous deformations
+
+Topological invariants
+
+## Berry Phase
+
+$$\gamma_n = i \oint_C d\mathbf{P} \cdot \mathbf{A}_n(\mathbf{P})$$
+
+particle moving magnetic
+
+
+C1 A | fork >
+
+Aharonob-Vign effect
+
+Cector potential A_n(P)
+
+Magnetic field 
+
+## Berry curvature 
+
+$$\mathbf{\Omega}_n(\mathbf{P}) = \nabla_{\mathbf{P}} \times \mathbf{A}_n(\mathbf{P})$$
+
+
+2D system P -> k, S a tar or dont
+
+## Chern Number over a 2D Brillouin Zone
+
+constant berry flux through S
+
+$$\gamma_n = \iint_S \mathbf{\Omega}_n(\mathbf{k}) \cdot d\mathbf{S} = 2\pi C$$
+
+
+Chern num C is an int
+
+Integer Quantum Hall Effect 
+
+Cyclotron orbuts in finite sample
+
+Chiral edge states along boundary
+
+Bulk investment ~
+
+Bulk gap closes at interfaces where the topological invariants changes
+
+Topological superconductor = superconductor + topological invariant
+
+Creation of exotic zero-energy particles at edges and surfaces
+
+majorana fermions
+
+E.Mahorana
+
+1D topological SC
+
+Localized low-mode = Majorana mode
+
+Charl edhe state
+
+
+Speard a flux into the system and I will get !
+
+2D Topological SC
+
+Majorana Fermions
+
+## Full Kitaev Chain Hamiltonian
+
+1D Topological Superconductor (Kitaev Chain)
+
+$$H = -\mu \sum_{i=1}^{N} c_i^\dagger c_i - \sum_{i=1}^{N-1} \left( t c_i^\dagger c_{i+1} + \Delta c_i c_{i+1} + \text{h.c.} \right)$$
+
+
+evidence for topological superconductivity
+
+How do we engineer topological super conductivity
+
+Common recipe spin-orbit coupling
+
+1D semiconductor-Superconductor
+
+Hybrid Structures
+
+1D manet -Seuperconducor Hybrids
+
+recipe + s-wave superconductivity
+
+S.Nahj Perge  eta al. Science 346
+
+N,Agheaee eta
+
+3D magnet-superconductor hybrid structure
+
+fill gapped strong toploical superconducting (TSC) phase described by chern number
+
+Fe/Re-)
+
+FeML
+
+Fe/Ta(11)
+
+Sprial state
+
+Gap less superconductor. 
+
+Topological Quantum Gates Braiding Majorana Zero Modes
+
+Creation of quantum gates
+
+Spatial exchange of multiple MZMs
+
+MZM → MZM → MZM (braiding/exchanging positions along the T-junction).
+B1 - B2
+
+In-plane AFM trivial 0 domain crossover out-plane FM topological
+
+Use elector-Sprin Resonance techniques to rotate individual spins
+
+[K. Yang et al. Science 366]
+[Y. Yang et al.]
+
+N Topological qubits
+
+At least 2N + 2 Majorana zero modes
+
+## Non-Abelian Exchange Rule
+
+$$|\psi_1 \psi_2\rangle \longrightarrow B_{12} |\psi_2 \psi_1\rangle$$
+
+
+Non-Abelian | fork1 fork2 > _PANA = B_12 | fork2 fork1 > NA
+
+B_12 : unitary matrix
+
+## Standard Clifford Gates Achievable via Majorana Braiding
+
+$$\sqrt{Z} = \begin{pmatrix} 1 & 0 \\ 0 & i \end{pmatrix}$$
+
+
+sqrt(Z) = ((1 , 0)(0, i))
+
+sqrt(X) = 
+
+H2 =
+
+CNOT = ((((((()))))))
+
+Gates that aren't possible with braiding alone:
+
+magic state for the T gate ( 1, 0 , )
+
+T-structure of magnetic adatoms on the surface of a 2D superconductor
+
