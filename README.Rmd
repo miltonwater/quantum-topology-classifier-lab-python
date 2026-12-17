@@ -6,15 +6,19 @@ output: github_document
 
 "Calculators plot points. Humans draw shapes."
 
-Bridge quantum physics notebooks to machine learning with interactive visuals. Start with a reproducible circuit-family baseline, then use lattice simulations to explain what the model can and can't see.
+Bridge quantum physics notebooks to machine learning with interactive visuals
 
 ## Requirements
 
-- Git and Python 3.12 for the local Jupyter workflow.
-- R, RStudio, and Quarto if you're working with the RStudio project or rendering Quarto notebooks.
-- QuSpin and Kwant are optional native Python tools for the physics examples. They're not required for the baseline or the browser viewer.
+Git, Python 3.12
+R, RStudio Quatro
+QuSpin, Kwant
 
 ## Setup
+
+This are commands to run in bash. Could exchange for powershell. The idea is was to have this data set local.
+
+Git has the parquet files in it. The data is 34+MB and including in the ../data/bronze/ folder for now.
 
 - [Setup guide](docs/setup.qmd): choose Python/Jupyter or RStudio/Quarto.
 - [Troubleshooting](docs/troubleshooting.qmd): check the active Python, Jupyter kernel, or R environment before rebuilding anything.
