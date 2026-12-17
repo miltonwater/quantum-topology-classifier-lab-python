@@ -1,0 +1,17 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - setup.qmd
+    - troubleshooting.qmd
+    - references.qmd
+
+metadata-files:
+  - _website.yml
+
+format:
+  html:
+    theme: cosmo
+execute:
+  enabled: false

@@ -1,0 +1,17 @@
+---
+title: "Data Bricks"
+author: "miltonwater"
+---
+
+# Data Bricks
+
+There was a presenter from DataBricks at URI on CS connect day from data bricks.
+Please find source.
+
+medallion levels
+bronze
+raw
+silver
+small aggregate data set
+gold
+finite cleanup and ready to use

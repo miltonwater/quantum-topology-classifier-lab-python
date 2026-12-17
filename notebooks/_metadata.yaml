@@ -1,0 +1,23 @@
+### quarto _metadata.yaml header ###
+title: "TITLE"
+author: "AUTHOR"
+date: today
+format: 
+  html: 
+    toc: true
+    toc-location: left
+    self-contained: true
+execute:
+  echo: true
+  # echo: fenced
+code-copy: hover
+code-fold: show
+code-tools: true
+freeze: auto
+editor: 
+  source: 
+    wrap: 72
+# engine: knitr
+# knitr: true
+engine: jupyter
+jupyter: python3

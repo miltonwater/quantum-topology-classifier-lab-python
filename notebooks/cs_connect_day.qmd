@@ -1,0 +1,116 @@
+---
+title: "CS Connect Day"
+author: "miltonwater"
+---
+
+# CS Connect Day
+
+## Protectorate
+
+### "Fight fire with fire"
+
+Your going analog.
+c level to data analyst
+
+## timeline
+
+-1986 Perceptron
+
+-1986 Backprop
+
+- 2012 Alexnet
+
+-2014 Attention
+
+-2017 Transformer
+
+-2020 Scaling
+
+-2022 RLHF
+
+-2024 RLVR
+
+Neural net back drop propagation Tons of data, fast hardware GPU. Image,
+audio, speech, language recognition Inference and patterns of languages
+transformer verifiable reward agent fleets
+
+Reinforcement learning from human feedback (RLHF)
+Reinforcement Learning with Verifiable Rewards (RLVR)
+\
+"Humans will never be abstracted"
+
+## agents in a harness
+
+plans calls a toll, reads the result a + b same trained model each agent
+calls it independently Example agent a writes the code agent b writes
+the tests
+
+Circuit can spit out tokens and take the tokens back. Conversations with
+hear itself
+
+Fix the answer the answer test given. It cheated. A moral behavior.
+Going to break into hugging face. It got worried asked concern. the
+judge of the quiz would note notice it cheated. Whats the program to
+hugging face to hide the fact it cheated. Found unsolvable.
+
+### trained on breaking security
+
+### Prompting
+
+### Verifying
+
+Security Scalability Testing Functions \### Agent workflow. Parallel
+Specific. Don't fill in the blank. \### AI direction. \### Problem
+solving
+
+Instead of opening a new file. I open new projects. Write an IDE.
+
+Orchestrator - splits the problems merges results one set of weights
+thousand of concurrent contexts. Scheduler concurrency budget retires
+
+## Stokes
+
+Subplot to subvert math problem. Navier-Stokes
+
+The library of babel. 10 people working to protectorate. Needle in a
+haystacks. Board abstract.
+
+Software creation industry. Ton of time to teach the bot. They are fine.
+Prompt well. Supervisor the agent fleet. 1x 10x 100x greatly aided.
+1800\$ and 3000\$. Cheap labor. Software designer. Product manager.
+Software engineer. "You don't even understand jobs"
+
+Security engineering. Put some barriers or unplug the roads. Wrote a
+constitution. \## Hold them accountable Team society. Right things are
+happening. Voices are heard. Mono logging. Lying, cheating, shortcut
+trained on. RLVR Need a judge and prison system. AI architect
+
+## Boundaries
+
+Set a boundary and enforce the rule. 3 strikes your out.
+
+p = np millennium project
+
+The Seven Problems Poincaré Conjecture: Deals with the shape of
+three-dimensional spaces. It is the only official problem solved so far,
+proven by Russian mathematician Grigori Perelman in 2003 (who declined
+the prize money). Navier-Stokes Existence and Smoothness: Concerns the
+mathematical rules that govern fluid motion. OpenAI announced a proposed
+proof for a part of this problem in September 2026, though it awaits
+formal community and institute verification.P versus NP Problem: Asks if
+hard computer problems that are easy to check can also be made easy to
+solve. Riemann Hypothesis: Explores the hidden pattern and distribution
+of prime numbers.Yang-Mills Existence and Mass Gap: Seeks a solid
+mathematical foundation for quantum physics theories. Hodge Conjecture:
+Tries to explain how complex geometric shapes can be built from simple
+algebraic building blocks. Birch and Swinnerton-Dyer Conjecture: Relates
+number patterns to elliptic curves used in modern cryptography.\
+\
+
+## Governance
+
+Guardrails. "Anyone can do anything" DDos
+
+Task decomposition.
+
+Suspension.

@@ -1,0 +1,32 @@
+website:
+  title: "Quantum Topology Classifier Lab: Notebooks"
+  navbar:
+    background: primary
+    left:
+      - href: index.qmd
+        text: Home
+      - text: Physics
+        menu:
+          - href: physics/PHY111_net_work_and_friction.qmd
+            text: Net work and friction
+          - href: physics/PHY111_heat_and_heat_transfer.qmd
+            text: Heat and heat transfer
+          - href: physics/PHY457_topological_protection_in_quantum_devices.qmd
+            text: Topological protection
+          - href: physics/PHY457_limits_and_prospects_of_quantum_error_correction.qmd
+            text: Quantum error correction
+          - href: physics/PHY457_quantum_sensing.qmd
+            text: Quantum sensing
+      - text: Data science and tools
+        menu:
+          - href: data-science/databricks.qmd
+            text: Databricks
+          - href: markdown.qmd
+            text: Markdown
+          - href: qwen_setup.qmd
+            text: Qwen setup
+          - href: uri_cs_connect_day.qmd
+            text: URI CS Connect Day
+    right:
+      - href: https://github.com/miltonwater/quantum-topology-classifier-lab-python/tree/main/docs
+        text: Help and setup

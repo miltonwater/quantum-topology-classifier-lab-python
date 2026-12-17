@@ -1,0 +1,25 @@
+---
+title: "Quantum Topology Classifier Lab: Documentation"
+---
+
+## Requirements
+
+Install [Quarto](https://quarto.org/docs/get-started/) to preview or render this documentation. RStudio is optional.
+
+## Setup
+
+From the repository root, run `quarto preview docs` for a local preview or `quarto render docs` to build the HTML in `docs/_site/`. The documentation project does not execute notebook code.
+
+- **[Get started](setup.qmd):** Set up Python/Jupyter or RStudio/Quarto.
+- **[Fix a problem](troubleshooting.qmd):** Check your environment, kernel, or render.
+- **[Find a reference](references.qmd):** Browse official docs and tutorials.
+
+The research notebooks are a different Quarto project. Consult the [repository source register](https://github.com/miltonwater/quantum-topology-classifier-lab-python/blob/main/SOURCES.md) before reusing images, code, course material, or examples. This website build does not publish the notebooks or figures.
+
+## How this project is configured
+
+- [`_quarto.yml`](https://github.com/miltonwater/quantum-topology-classifier-lab-python/blob/main/docs/_quarto.yml) defines the website project, the pages to render, and the output folder.
+- [`_metadata.yml`](https://github.com/miltonwater/quantum-topology-classifier-lab-python/blob/main/docs/_metadata.yml) applies shared defaults to these pages, such as language and table of contents.
+- [`_website.yml`](https://github.com/miltonwater/quantum-topology-classifier-lab-python/blob/main/docs/_website.yml) holds the title and navigation. `_quarto.yml` loads it explicitly.
+
+Both Quarto projects use a local `_site/` folder for generated HTML. The config files are tracked in Git; Git ignores the generated folders. `_site/` is not a deployment destination by itself.

@@ -1,0 +1,30 @@
+---
+title: "QWEN setup"
+author: "miltonwater"
+---
+
+# QWEN setup
+
+These a installation notes written by me but include documentation from QWEN. Could live in ../docs/qwen_setup.qmd
+
+Docker and WSL installed
+
+```{powershell}
+PS C:\Users\x> docker --version
+# Docker version 29.9.2, build a82e528
+PS C:\Users\x> docker compose version
+# Docker Compose version v5.6.1
+PS C:\Users\x> mkdir C:\\local_qwen
+```
+
+    Directory: C:\
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        11/19/2026  11:32 AM                local_qwen
+
+
+PS C:\Users\x> cd C:\\local_qwen
+PS C:\local_qwen> code .
+PS C:\local_qwen>

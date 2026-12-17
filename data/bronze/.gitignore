@@ -1,0 +1,6 @@
+# Track Parquet inputs at any depth; keep other files and hidden caches local.
+*
+!*/
+!*.parquet
+.*
+!/.gitignore

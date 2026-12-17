@@ -1,0 +1,275 @@
+---
+title: "Heat"
+author: "miltonwater"
+---
+
+# Heat
+
+## What happens when two object with different temperatures touch
+
+Energy goes from one to the other
+
+SI Unit is Joules
+
+Calorie energy needed to increase 1 gram of water's temperature by 1
+degree
+
+c is different heat and material
+
+$$Q_{heat} = mass * c_{change} * \Delta Temperature$$ \### How much heat
+
+```{python}
+#| label: heat-pot
+import math
+import scipy
+import scipy.constants as const
+
+aluminum_pot_mass = mass1 = 0.5 
+water_mass = mass2 =  0.250
+temp1_c = 20.0
+temp2_c = 80.0
+delta_temp = temp2_c - temp1_c
+
+water_c = 4168 # J/kg*C
+aluminum_c = 900 #J/kg*C
+
+
+q_water = mass1 * water_c * delta_temp
+q_pot = mass2 * aluminum_c * delta_temp
+
+q_total = q_water + q_pot
+print(f"{'q_total':<30}{q_total:<20.5f}{'q_total':<12}")
+```
+
+## Thermal Equilibrium
+
+Q_1 + Q_2 = 0. No heat escapes total heat moved is zero.
+
+### Find mass of cutting board
+
+```{python}
+#| label: cutting-board
+import math
+import scipy
+import scipy.constants as const
+
+mass_aluminum_pan = mass1 = 0.700 # kg
+mass_board = 1
+pan_c = 200 # C
+board_c = 20
+delta_temp = 80.0
+
+c_pan = 900 # J/(kg*C)
+c_wood = 1700 # J/(kg*C)
+
+print("Q_pan + Q_board = 0")
+print("mass_aluminum_pan * c_pan * delta_temp + mass_board * c_board * delta_temp = 0")
+
+mass_board = (mass_aluminum_pan * c_pan * (delta_temp - pan_c)) / (c_wood * (delta_temp - board_c))
+print(f"{'mass_board':<30}{mass_board:<20.5f}{'mass_board':<12}")
+```
+
+### Find hear of the pot
+
+Rinsing the pot off after cooking
+
+```{python}
+#| label: pot-heat
+import math
+import scipy
+import scipy.constants as const
+
+water_mass = 0.250
+water_temp_c = 20.0
+pot_mass = 0.500
+pot_temp_c = 150 # C
+
+print("Thermal Equilbirium")
+
+delta_temp = 59.1
+
+c_water = 4186 # J/(kg*C)
+
+
+c_pot = (pot_mass * c_water * (delta_temp - water_temp_c)) / (-1 * water_mass * (delta_temp - pot_temp_c)) 
+print(f"{'water_mass':<30}{water_mass:<20.5f}{'kg':<12}")
+print(f"{'c_water':<30}{c_water:<20.5f}{'J/(kg*C':<12}")
+print(f"{'delta_temp - water_temp_c':<30}{(delta_temp - water_temp_c):<20.5f}{'C':<12}")
+print(f"{'c_water':<30}{c_water:<20.5f}{'J/(kg*C':<12}")
+print(f"{'c_pot':<30}{c_pot:<20.5f}{'degree':<12}")
+ 
+
+
+# mass_aluminum_pan = mass1 = 0.700 # kg
+# mass_board = 1
+# pan_c = 200 # C
+# board_c = 20
+# delta_temp = 80.0
+# 
+# c_pan = 900 # J/(kg*C)
+# c_wood = 1700 # J/(kg*C)
+# 
+# print("Q_pan + Q_board = 0")
+# print("mass_aluminum_pan * c_pan * delta_temp + mass_board * c_board * delta_temp = 0")
+# 
+# mass_board = mass_aluminum_pan * c_pan * (delta_temp - pan_c)) / (c_wood * (delta_temp - board_c))
+# print(f"{'mass_board':<30}{mass_board:<20.5f}{'mass_board':<12}")
+```
+
+## Phase Changes
+
+solid, liquid, and gas
+
+$$Q = m * L$$
+
+Latent heat called L
+
+
+$$Q = m * L * \Delta T$$
+
+### Ice melt
+
+Find heat needed
+
+```{python}
+#| label: phase-solid-liquid
+import math
+import scipy
+import scipy.constants as const
+
+ice_mass = m = 0.750 # kg
+ice_temp_0 = 0
+water_temp_1 = 30.0
+latent_heat = L = 3.34e5
+c_water = c = 4186 # J/(kg*C)
+delta_temp = water_temp_1 - ice_temp_0
+
+Q_tot = m * L + m * c * delta_temp
+print(f"{'Q_tot':<30}{Q_tot:<20.5f}{'Joules':<12}")
+```
+
+## Heat Transfer
+
+Convection
+
+Radiation
+
+Conduction
+k is thermal conductivity
+k_copper is 390 J/m * C *s
+k_styrofoam is 0.010 J/m * C * s
+
+$$Q / t = k * Area * (T_2 - T_1) / distance$$
+
+### Cold rinse
+
+Find chill after rinse
+
+```{python}
+#| label: liquid-chilling
+import math
+import scipy
+import scipy.constants as const
+
+ice_mass = m = 0.750 # kg
+ice_temp_0 = 0
+water_temp_1 = 30.0
+latent_heat = L = 3.34e5
+c_water = c = 4186 # J/(kg*C)
+delta_temp = water_temp_1 - ice_temp_0
+
+Q_tot = m * L + m * c * delta_temp
+print(f"{'Q_tot':<30}{Q_tot:<20.5f}{'Joules':<12}")
+```
+
+#### References
+
+##### Angles and trig
+
+```{python}
+import math
+angle_degrees = 90
+angle_radians = math.radians(angle_degrees)
+cos_theta = math.cos(angle_degrees)
+print("cos of 90 degrees (rounded):", round(cos_theta, 10))
+```
+
+##### Newton's 2nd law
+
+```{python}
+# newtons 2nd law
+mass = 70.0 # kg
+acceleration_x = 1.23 # m/s^2
+F_net_x = mass * acceleration_x
+
+print(f"Net force: {F_net_x:.2f} N")
+```
+
+##### Mass on mars
+
+```{python}
+g_earth = 9.80  # m/s^2
+g_mars = 3.70   # m/s^2
+
+mass = 20.0     # kg
+
+weight_earth = mass * g_earth
+weight_mars = mass * g_mars
+
+print(f"{'Planet':<10}{'Gravity (m/s^2)':<20}{'Weight (N)':<12}")
+print(f"{'Earth':<10}{g_earth:<20.2f}{weight_earth:<12.2f}")
+print(f"{'Mars':<10}{g_mars:<20.2f}{weight_mars:<12.2f}")
+```
+
+##### SciPy
+
+SciPy at Geeks for geeks
+<https://www.geeksforgeeks.org/python/scipy-constants/>
+
+```{python}
+import scipy
+print("scipy version: ", scipy.__version__)
+
+import scipy.constants as const
+print("Pi:", const.pi)
+print("Speed of light (m/s):", const.c)
+print("Gravitational constant:", const.G)
+print("Gas constant:", const.R)
+print("Boltzmann constant:", const.k)
+print("Proton mass (kg):", const.proton_mass)
+```
+
+#### Kinematics
+
+```{python}
+#kinematics
+v_0 = 0.0 # m / s
+acceleration_x = 1.23 # m / s ^ 2
+time = 2.5 # sec
+
+v_f = v_0 + acceleration_x * time
+delta_x = v_0 * time + 0.5 * acceleration_x * time**2
+
+print(f"Final velocity: {v_f:.2f} m/s")
+print(f"Displacement: {delta_x:.2f} m")
+```
+
+#### Lab report structure
+
+1.  **Purpose:** What the experiment investigates.
+2.  **Procedure:** Steps followed during the experiment.
+3.  **Tables:** Measurements and recorded observations.
+4.  **Calculations:** Formulas, substitutions, units, and results.
+5.  **Uncertainty or percent error:** Compare experimental and accepted
+    values when appropriate.
+6.  **Conclusion:** Summarize findings and discuss sources of error.
+
+
+## Sources and provenance (AI-assisted review)
+
+> **Authorship:** Student-typed PHY111 class notes. Exact sources for the worked examples have not been established.
+
+- **Already linked in the notes:** [SciPy constants tutorial (GeeksforGeeks)](https://www.geeksforgeeks.org/python/scipy-constants/), a computing reference, not a source for the physics prompts.
+- **Primary library reference:** [SciPy constants API](https://docs.scipy.org/doc/scipy/reference/constants.html).
+- **Related reading, not problem attribution:** OpenStax, *College Physics*, [§14.2 Temperature Change and Heat Capacity](https://openstax.org/books/college-physics/pages/14-2-temperature-change-and-heat-capacity) and [§14.5 Conduction](https://openstax.org/books/college-physics/pages/14-5-conduction).
+- **Open provenance:** Verify the original problem statements and any reused template material before transferring them into other public work.

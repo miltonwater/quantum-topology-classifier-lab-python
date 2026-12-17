@@ -1,0 +1,52 @@
+---
+title: "Markdown"
+author: "miltonwater"
+---
+
+# Markdown Assignment
+
+The bottom portion includes boilerplate Quarto example. Let's move boilerplate into a ../notebooks/quarto_examples.qmd.
+I like the markdown.qmd
+
+'latex'
+
+## Data Science
+
+This week we **installed python (again)** and open a Colab Juypter
+notebook. Went over the syllabus. I made a private github repo for class
+work between laptop and desktop. I updated / installed: ....\* R ....\*
+Python \* Asteroid Packages installed: Numpy Myplot Pandas I also
+brought my fresh Windows 11 desktop up to speed. My desktop computer is
+a chrono currents sea vessel called *Courage*. Trying to remember my
+venv work. This semester I was going to try to focus code and not
+environments. Might need renv for Asteroid though.
+
+## Homework
+
+Write about your week. Must include Title, subtitle, italics, bold, a
+link to a website, bullet points and a picture.
+
+## Quarto
+
+Quarto enables you to weave together content and executable code into a
+finished document. To learn more about Quarto see <https://quarto.org>.
+
+## Running Code
+
+When you click the **Render** button a document will be generated that
+includes both content and the output of embedded code. You can embed
+code like this:
+
+```{python}
+1 + 1
+```
+
+You can add options to executable code like this
+
+```{python}
+#| echo: false
+2 * 2
+```
+
+The `echo: false` option disables the printing of code (only output is
+displayed).

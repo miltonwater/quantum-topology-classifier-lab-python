@@ -1,0 +1,21 @@
+---
+title: "Troubleshoot notebooks"
+---
+
+## Requirements
+
+Use the same terminal and working directory as the failing command. Identify whether this is a Python kernel, a Quarto render, or an R package issue.
+
+## Setup checks
+
+- **PowerShell:** Run `.\.venv\Scripts\python.exe` directly from the repository root. This doesn't depend on activating the environment or changing PowerShell's execution policy.
+- **Git Bash on Windows:** From the repository root, run `source .venv/Scripts/activate`. On macOS or Linux, use `source .venv/bin/activate`.
+- **Wrong kernel:** Run `import sys; print(sys.executable)` inside the notebook and compare it with your `.venv` interpreter. Use `python -m pip --version` in the same environment to check that pip is installing where you intend. Switch kernels or launch JupyterLab with the intended interpreter before reinstalling.
+- **Quarto render fails:** Start with `quarto check` and `quarto check jupyter`. Check the notebook's declared kernel and the Python environment Quarto detects. If the error names `nbformat` or `nbclient`, check that package in the selected Python, not another installed version.
+- **R package mismatch:** Open the correct `.Rproj`, check `getwd()`, then use `renv::status()` if the project has a lockfile. If an R chunk uses reticulate, `reticulate::py_config()` shows which Python it selected.
+
+## Last resort
+
+Save any work and note the active dependency list first. If the Python environment is broken, rename the local `.venv` and rebuild it from known dependencies. Don't delete notebooks, `renv.lock`, or project startup files just to diagnose an environment error.
+
+Sources: [Quarto troubleshooting](https://quarto.org/docs/troubleshooting/), [Quarto virtual environments](https://quarto.org/docs/projects/virtual-environments.html), and [renv status](https://rstudio.github.io/renv/reference/status.html).

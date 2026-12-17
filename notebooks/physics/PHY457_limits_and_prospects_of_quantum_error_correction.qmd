@@ -1,0 +1,414 @@
+---
+title: "Topological Protection in Quantum Devices: Applications and Limits"
+author: "miltonwater"
+---
+
+# Limits and Prospects of Quantum Error Correction with low-Density Parity Check Codes
+
+Shouzhen (Bailey) Gu
+URI Physics Colloquium
+20261211
+
+How we can solve this problem of
+
+How does quantum mechanics change the way we think about information processing
+
+super position
+
+2 or more qubit strong correlation
+
+quantum communication
+
+quantum cryptography
+
+quantum Metrology
+
+quantum many-body physics
+
+quantum computing
+
+quantum complexity theory
+
+factoring
+
+optimization problems
+
+quantum simulation
+
+linear algebra problems
+
+The enemyL noise
+
+quantum computer needs to isolated from environment
+
+more susceptible to noise than classical computers
+
+corrupt every qubit
+
+10e-3 maybe to 10e-6 error rate
+
+10e-17 quantum chemistry
+
+10e-18 binary computing
+
+logical qubit -> physical qubits
+
+use redundancy to detect and correct errors
+
+## QUantum error correction
+
+threshold therorem if p < p_th, can suppres errors by making a bigger
+
+logical error rate vs physical error rate
+
+more eifficient pro
+
+logical error rate per round vs code distance
+
+logical error per round vs code distane
+
+reduce overhead of QEC
+
+fundamental limits of noise-robust information processing 
+
+explore connections with physics and comp sci
+
+### Quantum complexity theory
+
+*goal new protocols*
+
+Error correction backgournd
+
+toplogicial codes
+
+nonlocal qLDPC codes
+
+connections to physics
+
+0 -> 000, 1 -> 111
+
+quantum complex
+
+no clonging theorem
+
+code staes satisfy constraints
+
+*symmetry*
+
+logical infomration delocalized
+
+bit flip errors
+
+bit-flip errors
+
+phase-flip errors Z: {0-0,1-1}
+
+measure stabilizer checks S-
+
+
+measure constraints font measure the logical infomration
+
+threshold theorem
+
+p_l alpha ( p /p_th)
+
+## fault tolerance
+
+quantum operation can be faulty
+circuit implement logical operations
+syndrome extraction circuit to measure stabilizer checks
+
+measure CNOT X_1,X_2, Y_3, X_4
+
+qunatum low-density parity-check (qLDPC)
+
+topolofical codes
+
+
+[A Kitaev, Ann phys 303, 2 (2003)]
+
+natural for experimental platforms
+with fixed qubits
+
+code space is the ground space of Hamiltonian realizing topological phase
+data qubit measure qubit leakage removal qubit
+
+[[n = O(L ^ 2),k = 1,d = L]]
+
+## the decoding problem
+
+stabilizer measurements flag when errors 
+decode 00101100
+suspected error
+
+### erasure qubits p
+
+atom loss, detectable leakage
+
+rasure noise gives hihgher thresholds and lower logical error rates
+
+*develop formalize for systematic study
+
+imperfect erasure check
+erasure checks are noisy
+do not know exactly when erasures occur
+
+erasures spread errors if undetected
+
+logical error earte P_L vs distance d
+
+importance of decoding
+
+decoding time 
+B. Terhal. Rev Mod. Phys
+2. M. H 
+
+time vs device size 
+
+deconing time increase
+
+backlog problem 
+
+QEC cycle
+
+min-weight decoding find smallest error consistent with the syndrome
+
+under i.i.d. noise
+
+not possible to do efficiently for generic codes
+
+L. Wang and A. Kubica ArXov 2603.22064
+
+surface code under depolarzing noise (Pauli, X, Y  < Z errors0
+
+Theorem^1 find min weight pauli error in surface is NP-hard
+
+Also NP-hardness in surface code with a tranversal logical CNOT gate
+
+setting of fault-tolerant computation
+
+compare with min-weight perfect mathcing for independent x/z erros
+
+*Independent matching of XZ errors in surface code high threshold and good error suppression
+
+an error of weight (1 + epsilion)*min K^2*logL)^)*(1/epsilion) time
+
+*introduce dynamic programming algorithmimplmenting RG-like procedure
+
+shar separation between exact approx minum-weight decoding
+
+naby deciders based on (approx) min weight deconding
+
+## Nolocal qLDPC
+
+Bravyi-Poulin-Terhal bound^1
+
+S/ Bravyi, D. Poulin and B. Terhal. Physs. Re lett 104
+
+kd^2 = )(n) in 2D
+
+n # phusical qubits k:# of logical qubit, d: distancce
+
+staurated by the surface code
+
+~1000 physical qubits / logical qubit for distance 30
+
+consider nonlocal qLDPC codes
+
+better parameters -> lower QEC overhead
+
+possible with movable qubits 
+
+keep check weight low for fault tolerance
+
+## finite -size codes bound and examples
+
+[[n,k,d]] and check weight w?
+
+formulate constraints
+
+variables are weight enumerators num of stabilizers of different weights
+
+new constraints based on check weight
+
+*tro to solve LP linear programming approahc for upper bounds on code parameters
+
+if no solution no code exits - contra postive.
+
+k vs n 
+
+code param d = 4
+
+k vs n
+
+code param d = 8
+
+P.Shor and R. Laflamme. Phys Rev lett 78 (1997)
+L.Wang,..., SG IEEE Trans. Inf Theory (2026)
+
+
+A symptotic bounds
+
+stabilizer codes weight 3 d gt 2 OR k  0 
+
+stabilier codes weight 4 k*d^2 = )(n)
+
+k,d = o quantum(n) ^1,2,3
+
+lower space overhead for QEC
+Quantume error correction
+
+
+
+Addressable logical operations
+
+timeoverhead
+practical size
+compatibility with hardware
+efficient decoding
+fault=tolerant syndrom extraction
+
+[A.leverrier]
+
+[C.A. Pattison and E. Tang
+
+## decoing quantum tanner codes
+
+local greedy algorithm flip qubits to decrease the syndrome
+
+theorem1 the decoder runs in O(n) time and corrects all errors of eright at most p*n for some constant p*
+
+[et al. Common Math. Phys. 405, 85 (2024)]
+[C. A. Pattison, and E. Tang STOC 919 *2023)
+
+cooralllary thershold p* for stochastic noise
+
+single porperty2 decode is robust to measure errors
+do not need to repeat measurements
+
+Addressable logical operations
+
+self correcting quantum memory
+
+active error correction. passive quantum memory can environment do all the work
+sotore quntum information in ground space of a hamiltonian
+cold bath to naturall  remove entropy
+thermally stable when weakly couple to a cold bath
+
+H = - Eplision_s * S_i
+
+good qLDPC code -> 3D code with optimal parameters and enregy barrier
+
+therorem layer codes with good qLDPC or random unpur codes form a partially serlf correcting quantum memo
+average memory time vs inut code size n
+
+max memory time t^*_Mmem = e^e^(oemga(beta))
+
+fault-tolerant quantum phases of matter
+study universal properties
+
+errors decoherence motivates mixed-stage phsaes
+
+new fault tolerance 
+
+[c. V. Coane, SG, and A. Kunica. arXiv
+
+eacQL -> FT QL -> LC
+
+QL local qunation global classical - FTQL local quantum global classical neccessarily FT - LC local qunatum local classical
+
+discover new lo
+
+hardness and approx in decoding topoligical codes
+
+bound on code param and explcity const
+
+qLDPC codes as a resource  efficent path to fault-tolerant quantium
+
+develop decoders for new QEC codes and protocols
+
+logical operations on qLDPC
+
+quantum phases of matter inspired by QEC
+
+PC protocols with quantum algorithms
+
+
+E.g. Gauss' law codes 1,2 in lattice gauge theory
+
+reduced overhead for near-term applications
+
+[a. Rajpit, A. Roggero]
+
+[S. Balasubramanian, M. Dabydova, and T. Lin arXiv 2605.10943]
+[R. Alicki et al. Open Syst. Inf. Dyn 17, 1 (2010)]
+
+errors are string
+
+a polynomial-time approximation schecme
+
+theorrem1 
+
+solve decode in top left square. look at bound condition. calc min weight.
+
+many decoders based on approx min weight decoing
+
+[L. Wang and A. Kubica. ]
+
+goal 
+
+*discover new logical operations vis phase equivalence*
+
+hardware
+
+syndrome extraction process flip to preserve state
+
+characterizes shallow-depth fault-tolerant operations
+
+Whats better then Monte Carlo to find circle?
+
+phase-flip errors {0-0,1->-1}
+
+quuotient into chains
+
+topology
+
+2D topological codes an error of weight (1+eplision)*min can be doung L^2(log(L))^(0)(1/eplision)
+
+
+```{python}
+#| label: error-correction
+import math
+import scipy
+import scipy.constants as const
+import numpy as np
+
+a_1 = np.array([1, 0])
+a_2 = np.array([0, 1])
+
+lattice = np.array([
+    n * a_1 + m * a_2
+    for n in range(5)
+    for m in range(5)
+])
+
+print(lattice)
+```
+
+#### Lab report structure
+
+1.  **Purpose:** What the experiment investigates.
+2.  **Procedure:** Steps followed during the experiment.
+3.  **Tables:** Measurements and recorded observations.
+4.  **Calculations:** Formulas, substitutions, units, and results.
+5.  **Uncertainty or percent error:** Compare experimental and accepted
+    values when appropriate.
+6.  **Conclusion:** Summarize findings and discuss sources of error.
+
+
+## Sources and provenance (AI-assisted review)
+
+> **Authorship:** Student-typed research talk notes, not a transcript. The body identifies the talk as “Limits and Prospects of Quantum Error Correction with Low-Density Parity-Check Codes” and names Shouzhen (Bailey) Gu; the preserved front matter has a different title.
+
+- **Related research:** [Gu's Caltech dissertation](https://thesis.caltech.edu/16388/). Use it to check terminology and find formal results; it is not verified as the source of these slides or formulas.
+- **Open provenance:** Verify the event and any materials reused from it. Do not treat hurried notation or recurring template text as a quotation.

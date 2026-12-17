@@ -1,0 +1,34 @@
+---
+title: "Set up the lab"
+---
+
+## Requirements
+
+Choose the workflow for the notebook you're opening: Python 3.12 and Git for Jupyter; R, RStudio and Quarto for the RStudio project. Use both workflows if the notebook actually needs both languages.
+
+## Setup
+
+### Python and Jupyter
+
+From the repository root in Windows PowerShell:
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install jupyterlab
+.\.venv\Scripts\python.exe -m jupyterlab
+```
+
+This boots JupyterLab; it does not install every notebook's dependencies. Follow the notebook's dependency note. Install from a `requirements.txt` only when a notebook supplies one. Use native Python environments for QuSpin and Kwant rather than assuming a browser kernel supports them. See [Quarto's virtual environment guide](https://quarto.org/docs/projects/virtual-environments.html).
+
+### RStudio and Quarto
+
+1. Open [the RStudio project](https://github.com/miltonwater/quantum-topology-classifier-lab-python/blob/main/notebooks/quantum-topology-classifier-lab-python.Rproj) in `notebooks/`.
+2. Run `getwd()` in the R console and confirm it points to `notebooks/`.
+3. If that project has a `renv.lock`, restore it with `renv::restore()`. If there's no lockfile, don't run restore or initialize a new one just to open the project. Use the notebook's named R dependencies.
+4. Run `quarto check` in the terminal before rendering. For a Quarto notebook using a Jupyter engine, also follow the Python setup. For an R chunk using `reticulate`, check its Python interpreter separately.
+
+[renv restore](https://rstudio.github.io/renv/reference/restore.html) manages the R package library, not the Python environment.
+
+## Updating the GitHub README
+
+Edit [README.Rmd](https://github.com/miltonwater/quantum-topology-classifier-lab-python/blob/main/README.Rmd) as the source. With R Markdown and Pandoc available, render it from the repository root with `rmarkdown::render("README.Rmd")`, then review the generated `README.md` diff before committing both. See [usethis on R Markdown READMEs](https://usethis.r-lib.org/reference/use_readme_rmd.html).

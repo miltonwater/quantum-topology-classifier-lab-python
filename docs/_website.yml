@@ -1,0 +1,13 @@
+# Website metadata loaded by _quarto.yml.
+website:
+  title: "Quantum Topology Classifier Lab: Documentation"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: setup.qmd
+        text: Get started
+      - href: troubleshooting.qmd
+        text: Fix a problem
+      - href: references.qmd
+        text: Find a reference

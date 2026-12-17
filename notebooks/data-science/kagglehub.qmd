@@ -1,0 +1,37 @@
+---
+title: "Kaggle HUB"
+---
+
+#Kaggle Hub
+
+This is my notes on how to include a dataset. So it has documentation but written by me.
+
+![Adding secrets to Google Colab.](/img/colab-secrets.jpg)
+
+This is documentation on getting started using Kaggle dataset within
+Google Colab. Please find reference.
+
+API TOKEN
+
+```         
+x
+```
+
+To use this token, set the KAGGLE_API_TOKEN environment variable:
+
+```         
+export KAGGLE_API_TOKEN=x
+```
+
+Or save it to \~/.kaggle/access_token, where the client will read it
+automatically:
+
+```         
+mkdir -p ~/.kaggle && echo x > ~/.kaggle/access_token && chmod 600 ~/.kaggle/access_token
+```
+
+Then you can use the client as follows:
+
+```         
+kaggle competitions list
+```
