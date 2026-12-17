@@ -68,4 +68,19 @@ The [project conventions](skills/NAMING_CONVENTIONS.md) reference [Google Search
 
 - [Fourier screenshot](figs/fourier-Screenshot%202026-12-17%20013401.jpg): Randall Munroe, [“Fourier,” xkcd #26](https://xkcd.com/26/), [CC BY-NC 2.5](https://creativecommons.org/licenses/by-nc/2.5/). Screenshot of the publisher's page. Its license is separate from the repository's code license.
 - [Same number of links, different wiring](figs/same_links_different_wiring.svg): original AI-assisted illustration of two synthetic graphs. Uses no QSBench records or presenter artwork.
-- Linked, not reproduced: Jasmin Bedow and Dirk K. Morr (2025), [“Solving the Bernstein-Vazirani problem using Majorana-based topological quantum algorithms,” Figure 2](https://www.nature.com/articles/s41534-025-01120-y/figures/2).
+- Paper reference: Jasmin Bedow and Dirk K. Morr (2025), [“Solving the Bernstein-Vazirani problem using Majorana-based topological quantum algorithms,” Figure 2](https://www.nature.com/articles/s41534-025-01120-y/figures/2).
+
+### Presentation screenshots
+
+These files were already tracked. The repository owner confirmed reuse for this notebook. Credits below identify the original source where known; an unconfirmed credit is not a claim of authorship or a blanket license for reuse.
+
+- [Königsberg bridges](figs/bridge_only_once-Screenshot%202026-12-17%20023816.jpg): [Scientific American: How the Seven Bridges of Königsberg Spawned New Math](https://www.scientificamerican.com/article/how-the-seven-bridges-of-koenigsberg-spawned-new-math/).
+- [Lattice illustration](figs/2d_joke-Screenshot%202026-12-17%20051355.jpg): Source credit not shown in the screenshot.
+- [Reciprocal lattice](figs/reciprocal_lattice-Screenshot%202026-12-17%20051709.jpg): [Wikipedia: Reciprocal lattice](https://en.wikipedia.org/wiki/Reciprocal_lattice).
+- [Reciprocal space](figs/reciprocal_space-Screenshot%202026-12-17%20051947.jpg): Source credit not confirmed from the screenshot.
+- [Topology overview](figs/topology-Screenshot%202026-12-17%20024831.jpg): Pragyaan, as credited in the screenshot.
+- [Bloch sphere](figs/bloch_sphere-Screenshot%202026-12-17%20024619.jpg): ResearchGate preview; original figure credit not confirmed.
+- [Majorana zero modes](figs/majorana_zero-Screenshot%202026-12-17%20022445.jpg): University of Luxembourg repository preview, as credited in the screenshot.
+- [Bernstein–Vazirani circuit](figs/qubit_count-Screenshot%202026-12-17%20022803.jpg): Excerpted screenshot of [Bedow and Morr (2025), Figure 2](https://www.nature.com/articles/s41534-025-01120-y/figures/2).
+- [Bicycle chain code](figs/bicycle_chain-Screenshot%202026-12-17%20051103.jpg): [Fast and Parallel High-Rate STAR Architecture for Megaquop Quantum Simulation](https://arxiv.org/abs/2606.25011).
+- [Medallion data architecture](figs/medallion-Screenshot%202026-12-16%20233944.jpg): Background for future data work; not a pipeline implemented in this notebook.
