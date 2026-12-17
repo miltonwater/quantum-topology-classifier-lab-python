@@ -16,3 +16,8 @@ This entry covers this session only.
 - Checked the local shard schema and training examples. In 20 training examples, adjacency matched the symmetric, zero-diagonal graph of transpiled CX pairs.
 - Suggested small checks for gate-count features, publisher splits, macro-F1 selection, a neighbor-feature comparison, final test metrics, and significance testing.
 - No notebook cells were changed or executed, no models were trained, and nothing was published or submitted. The full dataset and a formal grading rubric were not independently verified.
+
+## 2026-12-17: Notebook runtime and reproducibility repair (ChatGPT)
+
+- Fixed the adjacency diagnostic to stack Parquet row arrays within each circuit first. Updated the reproducibility record to show the feature list and validation score of the selected configuration.
+- Made unused experimental packages optional in the core run. Preserved the classifier comparison, publisher splits, and author-written interpretation. No human feedback or MLflow runs were collected.

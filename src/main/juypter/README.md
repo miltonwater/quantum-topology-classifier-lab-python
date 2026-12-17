@@ -30,24 +30,55 @@ The current branch does not bundle QSBench. Use the upstream files below, or see
 
 The [upstream QSBench repository](https://huggingface.co/datasets/QSBench/QSBench-Core-v1.0.0-demo/tree/main/data/shards) contains eight Parquet shards and eight CSV shards. Read one format, not both. For a stalled Hub loader, read the eight pinned Parquet shards directly with pandas. This avoids the Hub dataset-building step and works with the same URLs in Colab and locally.
 
-For the code below, use the original [data revision](https://huggingface.co/datasets/QSBench/QSBench-Core-v1.0.0-demo/tree/9f84981ecfdbc66abcef0070f73134c142e7f15c/data/shards). This is an AI-assisted setup example, not project analysis.
+For the code below, use the original [data revision](https://huggingface.co/datasets/QSBench/QSBench-Core-v1.0.0-demo/tree/9f84981ecfdbc66abcef0070f73134c142e7f15c/data/shards). The dataset name contains the publisher's release label `v1.0.0-demo`. The revision is the full Git commit that pins the exact files. The Hub uses `/resolve/` to serve file contents. This example uses pandas and PyArrow to read the files directly. This is an AI-assisted setup example, not project analysis. [Hugging Face Hub download guide](https://huggingface.co/docs/huggingface_hub/en/guides/download)
 
 ```python
 import pandas as pd
 
-base = (
-    "https://huggingface.co/datasets/QSBench/QSBench-Core-v1.0.0-demo"
-    "/resolve/9f84981ecfdbc66abcef0070f73134c142e7f15c/data/shards"
+dataset_name: str = "QSBench-Core-v1.0.0-demo"
+dataset_repository_url: str = f"https://huggingface.co/datasets/QSBench/{dataset_name}"
+
+# Pin all eight downloads to the same full Git commit for reproducibility.
+dataset_revision: str = "9f84981ecfdbc66abcef0070f73134c142e7f15c"
+shard_directory: str = "data/shards"
+shard_count: int = 8
+
+# The Hub's /resolve/ route serves the file at the specified revision.
+# https://huggingface.co/docs/huggingface_hub/en/guides/download
+shard_directory_url: str = (
+    f"{dataset_repository_url}/resolve/{dataset_revision}/{shard_directory}"
 )
-df = pd.concat(
-    [pd.read_parquet(f"{base}/QSBench-Core-v1.0.0-demo_shard_{i:05d}.parquet")
-     for i in range(8)],
-    ignore_index=True,
-)
-print(df.shape)
-print(df["split"].value_counts())
+
+shard_frames: list[pd.DataFrame] = []
+
+for shard_number in range(shard_count):
+    # The publisher uses five digits, from 00000 through 00007.
+    shard_suffix: str = str(shard_number).zfill(5)
+    shard_filename: str = f"{dataset_name}_shard_{shard_suffix}.parquet"
+    shard_url: str = f"{shard_directory_url}/{shard_filename}"
+
+    # path accepts an HTTPS URL. engine selects the Parquet reader.
+    # https://pandas.pydata.org/docs/reference/api/pandas.read_parquet.html
+    shard_frame: pd.DataFrame = pd.read_parquet(path=shard_url, engine="pyarrow")
+    shard_frames.append(shard_frame)
+
+# axis=0 stacks rows. ignore_index=True assigns one continuous row index.
+# The publisher's split column stays intact.
+# https://pandas.pydata.org/docs/reference/api/pandas.concat.html
+QSBench_df: pd.DataFrame = pd.concat(shard_frames, axis=0, ignore_index=True)
+
+split_counts: pd.Series = QSBench_df["split"].value_counts()
+print(QSBench_df.shape)
+print(split_counts)
 ```
 
 Use the existing `split` column for train, validation, and test. Keep setup paths and credentials out of the notebook. If the download is slow on your local network, try the same cell in a fresh Colab runtime.
 
 References: [Colab FAQ](https://research.google.com/colaboratory/faq.html), [VS Code Jupyter guide](https://code.visualstudio.com/docs/datascience/jupyter-notebooks), [conda environments](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html), and [pandas Parquet docs](https://pandas.pydata.org/docs/reference/api/pandas.read_parquet.html).
+
+## Notebook maintenance checklist
+
+- Follow the [repository instructions](../../../AGENTS.md) and [Python coding standard](../../../skills/PYTHON_CODING_STANDARD.md). Use typed result variables, named intermediate steps, and cited APIs.
+- Keep the pinned QSBench dataset and publisher splits. Compare baseline and graph features on validation, then use test only for final evaluation. Report the actual selected features and score.
+- Preserve the author's analysis, notes, and figures. Cite adapted methods beside the notebook cells; keep instructor notebooks out of the public repository. Record AI-assisted debugging in the companion help log.
+- Use a fresh kernel before hand-in. Check split counts, graph features, the test report, and the confusion matrix. Report what ran separately from anything still proposed.
