@@ -1,6 +1,6 @@
 ---
 title: "Topological Protection in Quantum Devices: Applications and Limits"
-author: "miltonwater"
+author: "Jasmin Bedow"
 ---
 
 ```{bash}
