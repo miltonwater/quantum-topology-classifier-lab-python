@@ -60,10 +60,12 @@ def unique_neighbor_pairs(neighbors: dict[int, set[int]]) -> set[tuple[int, int]
     relation to land
     :description: Return each undirected connection once, with its smaller index first.
     :return: set[tuple[int, int]]
-    """
-    return {
-        # smallest arg, biggest arg
-        (min(qubit, neighbor), max(qubit, neighbor))
-        for qubit, linked in neighbors.items()
-        for neighbor in linked
-    }
+    """ 
+    pairs: set[tuple[int, int]] = set()
+
+    for qubit, linked in neighbors.items():
+        for neighbor in linked:
+            pair = (min(qubit, neighbor), max(qubit, neighbor))
+            pairs.add(pair)
+
+    return pairs
