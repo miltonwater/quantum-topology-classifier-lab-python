@@ -84,3 +84,8 @@ These files were already tracked. The repository owner confirmed reuse for this 
 - [Bernstein–Vazirani circuit](figs/qubit_count-Screenshot%202026-12-17%20022803.jpg): Excerpted screenshot of [Bedow and Morr (2025), Figure 2](https://www.nature.com/articles/s41534-025-01120-y/figures/2).
 - [Bicycle chain code](figs/bicycle_chain-Screenshot%202026-12-17%20051103.jpg): [Fast and Parallel High-Rate STAR Architecture for Megaquop Quantum Simulation](https://arxiv.org/abs/2606.25011).
 - [Medallion data architecture](figs/medallion-Screenshot%202026-12-16%20233944.jpg): Background for future data work; not a pipeline implemented in this notebook.
+
+### Final notebook evaluation APIs
+
+- [SciPy binomtest](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.binomtest.html) and [Statsmodels McNemar documentation](https://www.statsmodels.org/stable/generated/statsmodels.stats.contingency_tables.mcnemar.html): exact paired correctness check. Statsmodels is a reference, not a notebook dependency.
+- [SHAP TreeExplainer](https://shap.readthedocs.io/en/stable/generated/shap.TreeExplainer.html) and [waterfall API](https://shap.readthedocs.io/en/stable/generated/shap.plots.waterfall.html): explanation of one predicted class.

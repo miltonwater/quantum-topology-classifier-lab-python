@@ -25,3 +25,7 @@ This entry covers this session only.
 ## 2026-12-17: Device scope and experiment tracking (ChatGPT)
 
 - Added factual notes on the benchmark's device scope and reproducibility, and an opt-in helper for local MLflow run metadata. Did not change model selection, analysis, or split handling or collect human feedback.
+
+## 2026-12-17: Evaluation helpers (ChatGPT)
+
+- Added clearly labeled AI-assisted helpers for per-model and paired bootstrap confidence intervals, exact McNemar, and one multiclass SHAP waterfall. Preserved the existing split and model-selection workflow. The student's interpretation is separate from these helpers.
