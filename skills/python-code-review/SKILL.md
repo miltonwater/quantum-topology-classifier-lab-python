@@ -5,6 +5,8 @@ description: Review Python diffs, teaching examples, notebooks with Python, and 
 
 # Review Python changes
 
+For set comparisons, check that repeated connections can safely collapse and that the order of set difference matches the claim. For `iloc`, verify the intended positions and exclusive slice bounds. Flag plots that depend on a measurement staying at a fixed column position.
+
 Apply the [Week 2 guidance](../PYTHON_CODING_STANDARD.md#week-2-python-for-data-science). Flag wildcard imports and unqualified calls to imported functions. Check that each constructed row matches its column labels in length and order.
 
 1. Establish the base and target revision, requested behavior, and affected files. Review the whole diff and enough callers and tests to understand the change. Use the merge base for a branch comparison.

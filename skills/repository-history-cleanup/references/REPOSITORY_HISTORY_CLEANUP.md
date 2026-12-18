@@ -41,4 +41,4 @@ Never replace a rejected lease with an unconditional force push. Assess other af
 
 - [GitHub: Removing sensitive data from a repository](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository)
 - [Git: commit-tree](https://git-scm.com/docs/git-commit-tree) and [push with an explicit lease](https://git-scm.com/docs/git-push)
-- [QSBench data attribution](../data/README.md#qsbench-local-example)
+- [QSBench data attribution](../../../data/README.md#qsbench-local-example)

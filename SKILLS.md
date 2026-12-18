@@ -7,6 +7,7 @@
 | [Data science notebook outline](skills/data-science-notebook-outline/SKILL.md) | Organizing or reviewing Jupyter notebooks against the [presentation checklist](skills/data-science-notebook-outline/references/notebook-outline.md) |
 | [Notebook provenance review](skills/notebook-provenance/SKILL.md) | Checking notebooks for names, citations, reuse rights, and review status before copying to this public repository |
 | [Python code review](skills/python-code-review/SKILL.md) | Reviewing Python diffs, examples, runtime behavior, tests, and attribution |
+| [Repository history cleanup](skills/repository-history-cleanup/SKILL.md) | Assessing unintended publication and planning cleanup of affected Git history |
 
 Start in [notebooks/](./notebooks/) for native Jupyter. See the [skills directory guide](skills/README.md) for paths and how to add a skill.
 
@@ -26,7 +27,7 @@ See [notebook governance](skills/NOTEBOOK_GOVERNANCE.md) for authorship, citatio
 
 ## Public history cleanup
 
-If a secret is exposed, revoke or rotate it first. If data or other material requiring separate terms appears in history, verify the exact license and whether public hosting is intended; attribution alone does not grant permission. Stage a removal and attribution plan first, review historical refs, and do not force-push or delete refs without explicit approval. See the [repository history cleanup runbook](docs/REPOSITORY_HISTORY_CLEANUP.md).
+Use the [repository history cleanup skill](skills/repository-history-cleanup/SKILL.md) to assess exposure and report findings. The [cleanup runbook](skills/repository-history-cleanup/references/REPOSITORY_HISTORY_CLEANUP.md) covers credential revocation, licensing checks, local previews, and verification.
 
 ## Handling API credentials
 
