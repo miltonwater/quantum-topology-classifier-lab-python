@@ -10,6 +10,14 @@
 | [Teaching template](../src/main/python/templates/template.py) | Keep public examples small, deterministic, and safe to import. Put working demonstrations in guarded `main()`. |
 | [Circuit adjacency](../src/main/python/CircuitAdjacency-test.py) | Keep ordered and repeated gate pairs; derive distinct neighbors separately. |
 
+## Week 2 Python for Data Science
+
+Source: Professor Indrani Mandal's [Python for Data Science](https://github.com/IndraniMandal/CSC310-S20/blob/master/02_python_programming.ipynb). Cell numbers count Markdown and code from 1. The QSBench applications below are project suggestions.
+
+- **Imports, cells 23–34.** “Never use `from <module> import *` - you have no control over your name space! Always use fully qualified function names for import.” Use a module alias such as `pd` in `pd.read_csv` so readers can identify the library.
+- **Lists of lists, cells 65–67.** The professor's comprehension builds one row per word with its uppercase form, lowercase form, and length. In project code, build each row in an explicit loop. For `qasm_raw`, retain the sample ID, original token and position. Use derived forms only for exploration. Splitting on whitespace alone cannot distinguish a gate definition from a gate applied to qubits.
+- **Named columns, cells 95–97.** Build the rows and column labels separately, then use [`pd.DataFrame(data=rows, columns=column_names)`](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html). For QSBench, create a separate guide with one row per observable column. Preserve the original name and split it from the right at the last two underscores with [`str.rsplit`](https://docs.python.org/3/library/stdtypes.html#str.rsplit). For example, `sign_ideal_Z_global` gives `sign_ideal`, `Z`, and `global`. Keep the original values in the circuit table.
+
 ## Write each step explicitly
 
 Write Python in explicit, debugger-friendly steps. At the start of a function, after its docstring, declare and initialize any return accumulator with a descriptive name and a type annotation. Build the result in named steps and return the variable. A return annotation describes the type. The assignment creates the value. Expand nested comprehensions, inline lambdas, and call arguments that hide meaningful work into ordinary loops, conditions, or intermediate assignments. Name and annotate important containers and intermediate values. Use comments to explain why an argument, data revision, file pattern, or assumption matters. Link to the relevant official API documentation beside the first use in teaching examples.

@@ -5,6 +5,8 @@ description: Review Python diffs, teaching examples, notebooks with Python, and 
 
 # Review Python changes
 
+Apply the [Week 2 guidance](../PYTHON_CODING_STANDARD.md#week-2-python-for-data-science). Flag wildcard imports and unqualified calls to imported functions. Check that each constructed row matches its column labels in length and order.
+
 1. Establish the base and target revision, requested behavior, and affected files. Review the whole diff and enough callers and tests to understand the change. Use the merge base for a branch comparison.
 2. Read the [Python coding standard](../PYTHON_CODING_STANDARD.md) when checking project conventions. Focus first on behavior: module imports, boundary and malformed inputs, instance state, and errors a caller can act on. For file I/O, check that it works from another directory and that diagnostic output cannot expose private information.
 3. Check that functions initialize a named, typed return accumulator where they build a result. Prefer explicit loops and named intermediate values over dense expressions that hide iteration, data loading, or transformations. Verify comments explain nonobvious arguments and link to official API documentation where the example relies on library behavior.

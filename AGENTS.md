@@ -6,6 +6,9 @@ For data science work in Jupyter notebooks, follow the [data science notebook ou
 
 Use this standard for project Python source, notebook code cells, and Python examples in chat or Markdown. Use the simplest course-supported approach and cite the professor's notebook when it supplies the method.
 
+- Never use wildcard imports. Call imported functions through their module or its alias, as in `pd.read_csv`.
+- Follow the [Week 2 examples](skills/PYTHON_CODING_STANDARD.md#week-2-python-for-data-science) for building rows and naming DataFrame columns. For QSBench, distinguish inspecting `qasm_raw` tokens from parsing circuit instructions. Split observable names from the right before building a column guide.
+
 - For each function that returns a value, declare and initialize a descriptively named, typed result immediately after its docstring. Populate it in steps and return the named variable on its own line. Use a meaningful starting value such as an empty set or list. For scalar results, use an initializer that fits the function's behavior and assign the computed value to the result before returning.
 - Use ordinary loops, explicit assignments, and descriptive names. Expand comprehensions, lambdas, chained transformations, nested calls in arguments, and computed expressions inside `return`. Name intermediate values when they represent distinct operations, such as finding bounds, constructing a tuple, or building a URL. Use standard pandas or NumPy operations for whole columns and arrays where the course examples support them.
 - Declare important containers, arrays, and DataFrames in named, typed assignments. When an API constructs a DataFrame, assign its result directly to a typed variable. Build the API inputs first.
