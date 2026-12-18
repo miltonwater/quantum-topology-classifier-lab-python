@@ -1,5 +1,7 @@
 # Project instructions
 
+For CSC310 final notebook work, follow the [course outline skill](skills/csc310-notebook-outline/SKILL.md). Preserve the author's existing headings and order.
+
 ## Python coding standard
 
 Use this standard for project Python source, notebook code cells, and Python examples in chat or Markdown. Use the simplest course-supported approach and cite the professor's notebook when it supplies the method.
