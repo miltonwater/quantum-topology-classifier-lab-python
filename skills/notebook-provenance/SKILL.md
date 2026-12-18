@@ -1,9 +1,11 @@
 ---
 name: notebook-provenance
-description: Audit Jupyter and Quarto notebooks for naming, citations, authorship and reuse rights before public migration.
+description: Review Jupyter and Quarto notebooks, screenshots, and figures for authorship, image credits, privacy, citations, and reuse rights before inclusion or publication.
 ---
 
 # Review notebook provenance
+
+For each image, follow [Images and screenshots](../NOTEBOOK_GOVERNANCE.md#images-and-screenshots). Record the cell, creator, source, permission, edits, and credit in the private review inventory. Hold any unresolved image. If private material was previously tracked, consult the [repository history cleanup skill](../repository-history-cleanup/SKILL.md) before proposing remediation.
 
 Follow the [notebook governance policy](../NOTEBOOK_GOVERNANCE.md). Preserve original notes and label additions separately. Use the [AI assistance log](../../src/main/juypter/QSBench-QuantumTopologyClassifer-juypter-HELP_LOG.md) for the scope of AI review and checks; don't treat it as the submitted notebook's AI Use Statement.
 

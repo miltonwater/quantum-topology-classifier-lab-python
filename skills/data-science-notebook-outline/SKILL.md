@@ -11,4 +11,5 @@ Read the [notebook outline](references/notebook-outline.md) and the target noteb
 - For an existing notebook, keep its headings and order intact. Match sections by meaning within their parent section. Ignore comments in fenced code blocks.
 - For predictive analysis, check that the notebook covers at least 4 models. Keep `Model Interpretation` and `Bias` as separate sections.
 - Place requested work under the closest existing heading. Follow each graph with an interpretation grounded in its observed results. If the graph has not run, flag the missing interpretation.
+- Before adding a screenshot or figure, follow [Images and screenshots](../NOTEBOOK_GOVERNANCE.md#images-and-screenshots). Keep the credit beside the image and explain the finding in the surrounding analysis.
 - For a review, report missing content under its existing heading. Flag missing or ambiguous sections before changing the hierarchy. Stop after the requested section or review.

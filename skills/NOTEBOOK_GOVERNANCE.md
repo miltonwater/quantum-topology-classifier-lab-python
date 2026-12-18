@@ -9,6 +9,19 @@ This policy covers Jupyter and Quarto notebooks and their accompanying figures, 
 - Cite a source beside the claim, quotation, adapted cell, dataset, or figure it supports. Record its author, title, link or DOI, date or revision, license or permission, and specific use in [SOURCES.md](../SOURCES.md). Put only references actually used in the deliverable's reference list. Label reading leads separately.
 - Use APA 7 for references. Cite recoverable public material normally and use [APA's personal-communication guidance](https://apastyle.apa.org/style-grammar-guidelines/citations/personal-communications/) for material readers cannot recover. Use readable references in Jupyter/Colab and, where a bibliography is configured, [Quarto citation syntax](https://quarto.org/docs/authoring/citations.html). Do not guess a missing speaker, date, or source.
 
+## Images and screenshots
+
+**Credit the original creator and verify reuse rights before including an image.** If either is unclear, keep the image local and cite the public source page when available.
+
+- Keep review copies in the repository's root `_private/` directory. Do not embed, link to, force-add, or publish those files. The [Git ignore rules](https://git-scm.com/docs/gitignore) apply to untracked files. Check the index and prior commits separately.
+- For a screenshot, identify who created the visible diagram, slide, comic, or other material. Taking the screenshot does not establish authorship of its contents. Check for names, account details, keys, and private links before sharing. Inspect the actual exported image after redaction.
+- For a figure you generated, name the dataset and link to the analysis cell or script. Credit any adapted design or code. For an outside image, check that the intended use and edits are covered by its terms or permission. Retain required notices.
+- Add descriptive alt text and a visible credit immediately below each reused image. Record the same details in [SOURCES.md](../SOURCES.md) for public material. Follow [Creative Commons attribution guidance](https://wiki.creativecommons.org/Recommended_practices_for_attribution) for CC works. Replace each placeholder in this example.
+
+  > Figure 1. [What the figure shows]. Adapted from [Title](SOURCE_URL) by [Creator], [date], [license](LICENSE_URL). Changes include [crop or annotations].
+
+- Inspect Markdown, HTML image tags, remote URLs, data URIs, cell attachments, saved outputs, and rendered exports. The [Jupyter notebook format](https://nbformat.readthedocs.io/en/latest/format_description.html) can store the image itself inside the notebook. Test the shared copy without access to private folders.
+
 ## Public release and reproducibility
 
 - Attribution is not permission. Do not publish instructor notebooks, solutions, slides, private course links, or third-party materials without verifying reuse rights. Review outputs, metadata, and figures as well as source cells. An underscore in a folder name does not make it private on GitHub.
