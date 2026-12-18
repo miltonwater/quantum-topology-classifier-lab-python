@@ -2,6 +2,8 @@
 # custom - gitignore
 #
 
+/_private
+
 .DS_Store
 Thumbs.db
 
@@ -550,9 +552,3 @@ __marimo__/
 .streamlit/secrets.toml
 
 
-.Rproj.user
-.Rproj.user
-.Rproj.user
-.Rproj.user
-.Rproj.user
-.Rproj.user
