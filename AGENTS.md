@@ -2,6 +2,8 @@
 
 For data science work in Jupyter notebooks, follow the [data science notebook outline](skills/data-science-notebook-outline/SKILL.md). Preserve the author's existing headings and order.
 
+Keep background learning notes separate from the QSBench analysis. Follow [notebook governance](skills/NOTEBOOK_GOVERNANCE.md#talks-and-personal-notes) before using material from a talk.
+
 For exposed credentials, restricted materials, or unintended publication in Git history, follow the [repository history cleanup skill](skills/repository-history-cleanup/SKILL.md). Report findings before corrective action. Obtain explicit authorization before rewriting history, deleting refs, or force-pushing.
 
 ## Python coding standard
@@ -16,7 +18,7 @@ Use this standard for project Python source, notebook code cells, and Python exa
 - Use ordinary loops, explicit assignments, and descriptive names. Expand comprehensions, lambdas, chained transformations, nested calls in arguments, and computed expressions inside `return`. Name intermediate values when they represent distinct operations, such as finding bounds, constructing a tuple, or building a URL. Use standard pandas or NumPy operations for whole columns and arrays where the course examples support them.
 - Declare important containers, arrays, and DataFrames in named, typed assignments. When an API constructs a DataFrame, assign its result directly to a typed variable. Build the API inputs first.
 - Comment on why consequential arguments, assumptions, and data revisions matter. Put official API links next to unfamiliar calls in a short comment or an adjacent Markdown cell. Trace methods to course examples where available. Keep the author's wording and attribution when citing or adapting course material.
-- Keep dataset identity, pinned revision, and shard path visible. Verify shard filenames and count before claiming the loader works. Keep the pinned source when reformatting. State any proposed source change and its effect on reproducibility.
+- Keep dataset identity, branch or pinned revision, and shard path visible. Verify shard filenames and count before claiming the loader works. Preserve the selected source when reformatting. State any proposed source change and its effect on reproducibility.
 
 ### Undirected neighbors
 
@@ -43,7 +45,7 @@ def unique_neighbor_pairs(
 
 ### QSBench Parquet shards
 
-The values below come from the existing notebook snippet. Confirm the eight shard paths at the pinned revision before using them for the submission.
+The QSBench notebook reads eight Parquet shards directly from Hugging Face using `main`. The files can change between runs. The example below preserves an earlier pinned snapshot for comparison. Keep the notebook on its selected branch unless the author requests a change.
 
 ```python
 import pandas as pd

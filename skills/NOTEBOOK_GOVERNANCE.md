@@ -9,6 +9,12 @@ This policy covers Jupyter and Quarto notebooks and their accompanying figures, 
 - Cite a source beside the claim, quotation, adapted cell, dataset, or figure it supports. Record its author, title, link or DOI, date or revision, license or permission, and specific use in [SOURCES.md](../SOURCES.md). Put only references actually used in the deliverable's reference list. Label reading leads separately.
 - Use APA 7 for references. Cite recoverable public material normally and use [APA's personal-communication guidance](https://apastyle.apa.org/style-grammar-guidelines/citations/personal-communications/) for material readers cannot recover. Use readable references in Jupyter/Colab and, where a bibliography is configured, [Quarto citation syntax](https://quarto.org/docs/authoring/citations.html). Do not guess a missing speaker, date, or source.
 
+## Talks and personal notes
+
+- Keep a private record of what you learned, what you tried, and what worked. Record the speaker, event, date, and public source when known. Preserve uncertainty about missing details.
+- If a concept helps explain the analysis, describe it in your own words and cite a source readers can consult. Review the speaker's slide or screenshot separately. Do not infer permission to publish it from attendance or familiarity with the concept. Check the event terms, slide license, or permission from the rights holder.
+- Leave unrelated material in personal notes. For example, [Databricks' medallion architecture](https://docs.databricks.com/aws/en/lakehouse/medallion) is background reading unless the project actually implements or evaluates those layers.
+
 ## Images and screenshots
 
 **Credit the original creator and verify reuse rights before including an image.** If either is unclear, keep the image local and cite the public source page when available.
