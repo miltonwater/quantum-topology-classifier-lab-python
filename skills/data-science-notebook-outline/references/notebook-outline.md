@@ -14,7 +14,7 @@
 #### Bar and pie charts graphs for categorical variables
 #### Histograms and density plots for continuous numerical data
 #### Plot followed by inference, explain the graph and what information is conveyed by the graph
-#### Do not leave graph interpretation up to the audience(or the TA). We don't know anything about your data. Interpret your data for us. 
+#### Do not leave graph interpretation up to the audience. We don't know anything about your data. Interpret your data for us.
 #### Scatter matrix
 #### Highlight pair plots that are of special interest and explain the plots
 #### Boxplots to show the behaviors of different variables on their target values

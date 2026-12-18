@@ -4,7 +4,7 @@
 
 | Skill | Use when |
 | --- | --- |
-| [CSC310 notebook outline](skills/csc310-notebook-outline/SKILL.md) | Organizing or reviewing a final notebook against the [course headings](skills/csc310-notebook-outline/references/course-outline.md) |
+| [Data science notebook outline](skills/data-science-notebook-outline/SKILL.md) | Organizing or reviewing Jupyter notebooks against the [presentation checklist](skills/data-science-notebook-outline/references/notebook-outline.md) |
 | [Notebook provenance review](skills/notebook-provenance/SKILL.md) | Checking notebooks for names, citations, reuse rights, and review status before copying to this public repository |
 | [Python code review](skills/python-code-review/SKILL.md) | Reviewing Python diffs, examples, runtime behavior, tests, and attribution |
 

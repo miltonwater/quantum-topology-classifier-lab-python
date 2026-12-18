@@ -1,6 +1,6 @@
 # Project instructions
 
-For CSC310 final notebook work, follow the [course outline skill](skills/csc310-notebook-outline/SKILL.md). Preserve the author's existing headings and order.
+For data science work in Jupyter notebooks, follow the [data science notebook outline](skills/data-science-notebook-outline/SKILL.md). Preserve the author's existing headings and order.
 
 ## Python coding standard
 
