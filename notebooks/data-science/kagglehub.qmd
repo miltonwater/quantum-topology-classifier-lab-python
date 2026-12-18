@@ -6,7 +6,7 @@ title: "Kaggle HUB"
 
 This is my notes on how to include a dataset. So it has documentation but written by me.
 
-![Adding secrets to Google Colab.](../img/colab-secrets.jpg)
+In Google Colab, add the Kaggle credential in the Secrets panel. Keep the token out of notebook cells and saved outputs.
 
 This is documentation on getting started using Kaggle dataset within
 Google Colab. Please find reference.
