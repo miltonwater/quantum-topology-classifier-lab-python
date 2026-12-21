@@ -4,7 +4,7 @@ This register lists sources for public material in the lab. This register isn't 
 
 | Used in | Author or organization | Title and link | Version or date | License or permission | What was used or changed |
 | --- | --- | --- | --- | --- | --- | --- |
-| [QSBench notebook](src/main/juypter/QSBench-QuantumTopologyClassifer-juypter.ipynb), SHAP section | [Professor Indrani Mandal](https://github.com/IndraniMandal) | `CSC310_wk14_shap.ipynb`, CSC 310 Week 14 | Fall 2026 | Instructor material, redistribution permission unverified | Adapted the waterfall (cell 3) and beeswarm (cell 7) to one multiclass probability. Codex assisted with plotting, verification and the adjacency fix. |
+| [QSBench notebook](src/main/juypter/QSBench-QuantumTopologyClassifer-juypter.ipynb), SHAP section | [Professor Indrani Mandal](https://github.com/IndraniMandal) | `CSC310_wk14_shap.ipynb`, CSC 310 Week 14 | Fall 2026 | Instructor material, redistribution permission unverified | Adapted the waterfall and beeswarm examples to explain the scaled kNN model's `hea` class probability, using a training background sample and held-out test examples. Codex assisted with this code adaptation; the new cells have not been run. |
 | [QSBench notebook](src/main/juypter/QSBench-QuantumTopologyClassifer-juypter.ipynb), report headings | Professor Lutz Hamel | [Structure of a Data Analysis Report](https://nbviewer.org/github/lutzhamel/ds/blob/master/notes/24-report-writing.ipynb) | 24-report-writing.ipynb | Public link for attribution | Added report headings based on the introduction, analysis, results and discussion outline. |
 
 Add a short citation next to each adapted cell, quote, or figure and link to the corresponding source here. Distinguish original notes, AI-assisted material, instructor material, and third-party sources. Do not publish course solutions, private source links, or material you have not cleared for reuse.
@@ -96,7 +96,7 @@ These notes preserve the source credits available for the removed screenshots. V
 ### Final notebook evaluation APIs
 
 - [SciPy binomtest](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.binomtest.html) and [Statsmodels McNemar documentation](https://www.statsmodels.org/stable/generated/statsmodels.stats.contingency_tables.mcnemar.html): exact paired correctness check. Statsmodels is a reference, not a notebook dependency.
-- [SHAP TreeExplainer](https://shap.readthedocs.io/en/stable/generated/shap.TreeExplainer.html) and [waterfall API](https://shap.readthedocs.io/en/stable/generated/shap.plots.waterfall.html): explanation of one predicted class.
+- [SHAP Explainer](https://shap.readthedocs.io/en/latest/generated/shap.Explainer.html), [beeswarm API](https://shap.readthedocs.io/en/latest/generated/shap.plots.beeswarm.html), and [waterfall API](https://shap.readthedocs.io/en/latest/generated/shap.plots.waterfall.html): permutation explanations and global/local plots for one selected class probability.
 
 ## XGBoost comparison references
 

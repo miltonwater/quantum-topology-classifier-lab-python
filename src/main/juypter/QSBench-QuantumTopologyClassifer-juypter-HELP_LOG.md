@@ -10,6 +10,12 @@ Each entry records the date, tool, task, changes or checks, and what was not ver
 
 This entry covers this session only.
 
+## 2026-12-21: Cross-validation and SHAP update (Codex)
+
+- Set the shared five-fold `KFold` splitter to `shuffle=False` and removed `random_state`, which is invalid when shuffling is disabled.
+- Added SHAP permutation explanations for the scaled kNN model's `hea` probability: training rows form the background sample and held-out test rows are explained. Added waterfall and beeswarm plotting cells, attributed to the attached Week 14 course notebook, and updated `SOURCES.md`.
+- The notebook was not run after these edits. SHAP compatibility, runtime, and rendered plots remain unverified; the student must inspect the outputs and write the interpretation and required AI Use Statement.
+
 ## 2026-12-16: Notebook and adjacency review (Codex)
 
 - Reviewed the notebook, local course examples as references, and the QSBench dataset card. Found two loaders and no model or evaluation cells.
